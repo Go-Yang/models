@@ -1,0 +1,5 @@
+train: D:/slam_bed/images/train
+val: D:/slam_bed/images/val
+
+nc: 1
+names: ['bed']
